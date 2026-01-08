@@ -1,0 +1,24 @@
+{
+  "name": "twist-mind-zone-links",
+  "version": "1.0.0",
+  "description": "Fully animated social media links page for Twist Mind Zone",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": [
+    "social-links",
+    "linktree",
+    "animated",
+    "responsive",
+    "particles",
+    "tmz"
+  ],
+  "author": "Redix Digital Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/twist-mind-zone-links"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "profile": {
+    "name": "TwistMindZone",
+    "handle": "@twistmindzone",
+    "avatar": "logo-tiktok.png",
+    "bio": "Digital Entrepreneur | Video Editing | Web Dev"
+  },
+  "links": [
+    {
+      "platform": "TikTok",
+      "url": "https://www.tiktok.com/@twistmindzone?_r=1&_t=ZP-91OrOomqBQ7",
+      "icon": "fa-brands fa-tiktok",
+      "color": "#ff0050"
+    },
+    {
+      "platform": "YouTube Shorts",
+      "url": "https://www.youtube.com/@twistmindzone/shorts",
+      "icon": "fa-brands fa-youtube",
+      "color": "#FF0000"
+    },
+    {
+      "platform": "Snapchat",
+      "url": "https://www.snapchat.com/@sayy_more?invite_id=t-ELYoGE&locale=en_US&share_id=f8JRPxn5SzCBR_PlUSpQow&sid=c53a9132595e402185c2cdbc7755eb92",
+      "icon": "fa-brands fa-snapchat",
+      "color": "#FFFC00"
+    },
+    {
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/profile.php?id=100093532416492&mibextid=wwXIfr",
+      "icon": "fa-brands fa-facebook-f",
+      "color": "#1877F2"
+    }
+  ],
+  "footer": {
+    "text": "Developed by",
+    "company": "Redix Digital Solutions",
+    "website": "https://redix.digital"
+  }
+}
